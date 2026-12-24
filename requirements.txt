@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+openpyxl
+ucimlrepo
+kagglehub
+tensorflow
+opencv-python
+torch
+transformers
+nltk
+emoji
